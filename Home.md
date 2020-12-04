@@ -1,1 +1,4 @@
-Welcome to the theme-check wiki!
+Editor installation instructions:
+
+* [VSCode](https://github.com/Shopify/theme-check-vscode/releases)
+* [Vim/NeoVim](vim.md)
