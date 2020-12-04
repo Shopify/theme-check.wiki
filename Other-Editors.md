@@ -9,4 +9,4 @@ For instance, the following pieces of docs were used to develop the integrations
 - https://code.visualstudio.com/api/language-extensions/language-server-extension-guide
 - https://github.com/dense-analysis/ale/blob/master/doc/ale.txt#L212-L251
 
-Your favourite editor probably has something similar. Search for it, implement it and show us how you did it! PRs welcome!
+Your favourite editor probably has something similar. Search for "$MY_EDITOR LSP client extension" in your favourite search engine, implement it and show us how you did it! PRs welcome!
