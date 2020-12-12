@@ -54,6 +54,8 @@ For sublime, you can do this by integrating with the [LSP](https://github.com/su
    }
    ```
 
+   4. Save the file.
+
 4. Restart Sublime
 
 5. ...
