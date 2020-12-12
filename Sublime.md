@@ -6,6 +6,12 @@ For sublime, you can do this by integrating with the [LSP](https://github.com/su
 
 0. Install Package Control (should already be done)
 
+1. Install `theme-check`
+
+   ```bash
+   dev clone theme-check && dev up
+   ```
+
 1. Install the LSP package
 
    1. Open the Command Palette (`CMD+Shift+P`)
@@ -33,7 +39,7 @@ For sublime, you can do this by integrating with the [LSP](https://github.com/su
      "clients": {
        "theme-check": {
          "command": [
-           "liquid-server"
+           "/Users/$YOUR_USERNAME/src/github.com/Shopify/theme-check/bin/liquid-server"
          ],
          "enabled": true,
          "languageId": "html",
