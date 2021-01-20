@@ -6,11 +6,7 @@ For sublime, you can do this by integrating with the [LSP](https://github.com/su
 
 0. Install Package Control (should already be done)
 
-1. Install `theme-check`
-
-   ```bash
-   dev clone theme-check && dev up
-   ```
+1. Install `theme-check` (follow instuctions on the README)
 
 1. Install the LSP package
 
@@ -32,14 +28,14 @@ For sublime, you can do this by integrating with the [LSP](https://github.com/su
 
       ![settings](https://screenshot.click/11-47-oza2h-5ncru.png)
 
-   3. Paste the following LSP client config into your LSP settings *and replace `$YOUR_USERNAME` by your username.*
+   3. Paste the following LSP client config into your LSP settings *and replace `$PATH_TO_THEME_CHECK_LIQUID_SERVER` by your the output of `which theme-check-language-server`.*
 
    ```json
    {
      "clients": {
        "theme-check": {
          "command": [
-           "/Users/$YOUR_USERNAME/src/github.com/Shopify/theme-check/bin/liquid-server"
+           "$PATH_TO_THEME_CHECK_LANGUAGE_SERVER"
          ],
          "enabled": true,
          "languageId": "html",
