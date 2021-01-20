@@ -31,7 +31,7 @@ For sublime, you can do this by integrating with the [LSP](https://github.com/su
    3. In a terminal, figure out where `theme-check-language-server` is located.
     
    ```sh
-   which theme-check-language-server
+   $ which theme-check-language-server
    ```
 
    3. Paste the following LSP client config into your LSP settings *and replace `$PATH_TO_THEME_CHECK_LIQUID_SERVER` by your the output of the previous command.*
