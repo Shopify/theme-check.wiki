@@ -28,7 +28,13 @@ For sublime, you can do this by integrating with the [LSP](https://github.com/su
 
       ![settings](https://screenshot.click/11-47-oza2h-5ncru.png)
 
-   3. Paste the following LSP client config into your LSP settings *and replace `$PATH_TO_THEME_CHECK_LIQUID_SERVER` by your the output of `which theme-check-language-server`.*
+   3. In a terminal, figure out where `theme-check-language-server` is located.
+    
+   ```sh
+   which theme-check-language-server
+   ```
+
+   3. Paste the following LSP client config into your LSP settings *and replace `$PATH_TO_THEME_CHECK_LIQUID_SERVER` by your the output of the previous command.*
 
    ```json
    {
