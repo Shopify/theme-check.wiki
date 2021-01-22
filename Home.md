@@ -1,6 +1,6 @@
-(Coming Soon!) Editor installation instructions:
+Editor installation instructions:
 
-* [VSCode](https://github.com/Shopify/theme-check-vscode)
+* On the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Shopify.theme-check-vscode)
 * [Vim/NeoVim](Vim-Neovim)
 * [Sublime](Sublime)
 * [Others](Other-Editors)
