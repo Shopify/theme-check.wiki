@@ -1,8 +1,8 @@
-`bin/liquid-server` is a server that follows the [Language Server Protocol](https://microsoft.github.io/language-server-protocol/overviews/lsp/overview/) popularized and developed by Microsoft. 
+`theme-check-language-server` is a server that follows the [Language Server Protocol](https://microsoft.github.io/language-server-protocol/overviews/lsp/overview/) popularized and developed by Microsoft.
 
-This means that it technically fits any editor that implements an LSP Client. 
+This means that it technically fits any editor that implements an LSP Client.
 
-Therefore, if your editor is not in the list of editors, what you need to do is figure out the glue code necessary for your editor to start and communicate with `liquid-server` via the LSP protocol.
+Therefore, if your editor is not in the list of editors, what you need to do is figure out the glue code necessary for your editor to start and communicate with `theme-check-language-server` via the LSP protocol.
 
 For instance, the following pieces of docs were used to develop the integrations with vim and VSCode:
 
