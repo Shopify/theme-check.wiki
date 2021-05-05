@@ -2,6 +2,26 @@ Theme-Check is implemented as an LSP server. This means that it integrates prett
 
 If installed via homebrew, the path to the language server should be on your $PATH as `theme-check-liquid-server`
 
+## [neoclide/coc.nvim](/neoclide/coc.nvim) Configuration
+
+In `coc-settings.json` opened by `:CocConfig` , add:
+
+```json
+{
+  "languageserver": {
+    "liquid": {
+      "command": "theme-check-language-server",
+      "filetypes": [
+        "liquid"
+      ],
+      "rootPatterns": [
+        ".theme-check.yml"
+      ]
+    }
+  }
+}
+```
+
 ## [dense-analysis/ale](/dense-analysis/ale) Configuration
 
 ```viml
