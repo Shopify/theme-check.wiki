@@ -8,7 +8,7 @@ Add the following initialization code to your `init.vim`:
 
 ```
 lua << EOF
-require'lspconfig'.pyright.setup{}
+require'lspconfig'.theme_check.setup{}
 EOF
 ```
 
