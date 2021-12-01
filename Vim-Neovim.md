@@ -26,6 +26,13 @@ In `coc-settings.json` opened by `:CocConfig` , add:
       "filetypes": [
         "liquid"
       ],
+      "settings": {
+        "themeCheck": {
+          "checkOnOpen": true,
+          "checkOnChange": true,
+          "checkOnSave": true,
+        }
+      },
       "rootPatterns": [
         ".theme-check.yml"
       ]
