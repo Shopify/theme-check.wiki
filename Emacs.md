@@ -17,3 +17,5 @@ Below is an example configuration to be used with [`web-mode`](https://github.co
                      :activation-fn (lsp-activate-on "\\.liquid\\'")
                      :server-id 'theme-check)))
 ```
+
+See https://emacs-lsp.github.io/lsp-mode/page/adding-new-language/ for more information.
